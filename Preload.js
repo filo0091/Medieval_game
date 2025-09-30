@@ -1,0 +1,2 @@
+export default class Preload extends Phaser.Scene{constructor(){super('Preload');}
+preload(){this.load.image('player','warrior.png');this.load.image('enemy','orc_enemy.png');this.load.image('powerup','health_potion.png');this.load.audio('bgm','music.ogg');this.load.audio('powerup_sound','powerup.wav');this.add.text(this.scale.width/2,this.scale.height/2,'Caricamento...',{fontSize:'24px',fill:'#fff'}).setOrigin(0.5);}create(){this.scene.start('Game');}}

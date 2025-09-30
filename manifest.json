@@ -1,0 +1,1 @@
+{ "name":"My Mobile Web Game","short_name":"MobileGame","start_url":"./index.html","display":"standalone","orientation":"portrait","background_color":"#2c3e50","theme_color":"#3498db","icons":[{"src":"warrior.png","sizes":"192x192","type":"image/png"}]}
